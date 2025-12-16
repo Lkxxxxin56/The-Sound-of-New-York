@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sound of NYC</title>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.min.js"></script>
+  <script src="https://nbrosowsky.github.io/tonejs-instruments/Tonejs-Instruments.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="poster-border">
+    <div class="content-wrapper">
+
+      <!-- Header -->
+      <header class="header">
+        <h1>THE SOUND OF NYC</h1>
+        <h2>Build a New York skyline and hear it turn into jazz.</h2>
+      </header>
+
+      <!-- Controls -->
+      <section class="controls">
+        <button id="playBtn" class="btn-primary">▶ PLAY</button>
+        <button id="clearBtn" class="btn-secondary">CLEAR</button>
+
+        <div class="control-group">
+          <label for="tempoSlider">TEMPO</label>
+          <input type="range" id="tempoSlider" min="60" max="160" value="100" />
+          <span class="tempo-value" id="tempoValue">100</span>
+          
+        
+        </div>
+      </section>
+
+      <!-- Canvas + Overlay UI -->
+      <section id="canvas-wrapper">
+        <div id="canvas-container"></div>
+        
+        <!-- Building selector -->
+        <div id="building-ui">
+          <label for="buildingSelect">BUILD</label>
+          <select id="buildingSelect">
+            <option value="empire">Empire State Building</option>
+            <option value="liberty">Statue of Liberty</option>
+            <option value="stpatrick">St. Patrick's Cathedral</option>
+            <option value="arch">Washington Square Arch</option>
+          </select>
+        </div>
+      </section>
+      
+      <footer class="poster-footer">
+        <span>The Sound of NYC</span> · Interactive jazz composition · Code of Music
+      </footer>
+    <div>
+
+  <!-- Scripts -->
+  <script src="interactions.js"></script>
+  <script src="drawings.js"></script>
+  <script src="sounds.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
